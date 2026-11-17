@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ПромХолодКомплект: ремонт и обслуживание промышленного холода в Москве и области</title>
+<meta name="description" content="Ремонт, обслуживание и наладка промышленного холодильного оборудования в Москве и Московской области. Инженер на объекте в течение 24 часов, выезд с диагностикой 2 000 ₽, гарантия на работы до 12 месяцев.">
+<meta property="og:title" content="ПромХолодКомплект: инженер на объекте за 24 часа">
+<meta property="og:description" content="Камера не набирает температуру или встал агрегат? Выезд с диагностикой 2 000 ₽, гарантия на работы до 12 месяцев.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#e8eef1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a5c8f'/%3E%3Cg stroke='%23fff' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M16 5v22M6.5 10.5l19 11M6.5 21.5l19-11'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..800&family=Golos+Text:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="motion.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top" id="header">
+  <div class="top__in wrap">
+    <a class="logo" href="#top" aria-label="ПромХолодКомплект, на главную">
+      <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0a5c8f"/><g stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M16 5v22M6.5 10.5l19 11M6.5 21.5l19-11"/></g></svg>
+      <span><b>ПромХолод</b>Комплект</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#circuit" data-roll>Как находим причину</a>
+      <a href="#services" data-roll>Услуги</a>
+      <a href="#price" data-roll>Стоимость</a>
+      <a href="#faq" data-roll>Вопросы</a>
+    </nav>
+    <a class="btn btn--sm" href="#contact" data-magnetic><span>Вызвать<span class="hide-s"> инженера</span></span></a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero wrap">
+  <div class="hero__text">
+    <h1 data-wave data-wave-min="420" data-wave-max="800" data-wave-radius="220">Инженер на объекте за 24 часа</h1>
+    <p class="lead">Ремонт, обслуживание и наладка промышленного холода в Москве и Московской области. Камера не набирает температуру или встал агрегат: приедем, найдём причину и назовём смету. Выезд с диагностикой стоит 2 000 ₽.</p>
+    <div class="hero__act">
+      <a class="btn" href="#contact" data-magnetic><span>Вызвать инженера</span></a>
+      <a class="textlink" href="#circuit" data-roll>Как мы ищем причину</a>
+    </div>
+  </div>
+  <div class="ctrl is-ok" id="ctrl" role="img" aria-label="Табло холодильной камеры: температура выходит с плюс 9 на режим минус 18 градусов">
+    <p class="ctrl__name">Камера №2, уставка −18 °C</p>
+    <p class="ctrl__t"><span id="hT">−18,0</span><b>°C</b></p>
+    <p class="ctrl__st"><i class="ctrl__dot"></i><span id="hS">В норме</span></p>
+    <ul class="ctrl__list" id="hList">
+      <li><span>Компрессор</span><em>в норме</em></li>
+      <li><span>Конденсатор</span><em>в норме</em></li>
+      <li><span>Испаритель</span><em>в норме</em></li>
+      <li><span>Автоматика</span><em>в норме</em></li>
+    </ul>
+  </div>
+</section>
+
+<!-- МАНИФЕСТ -->
+<section class="manifest wrap" aria-label="Подход">
+  <p id="manifest">Когда камера не набирает температуру, товар теряет деньги каждый час. Поэтому мы не спорим о цене по телефону. Инженер приезжает в течение суток, смотрит контур и называет причину. Выезд с диагностикой стоит две тысячи рублей.</p>
+</section>
+
+<!-- СЦЕНА КОНТУРА -->
+<section class="sec wrap" id="circuit-h">
+  <h2 class="mask">Как мы находим причину, пока камера теплеет</h2>
+  <p class="sec__lead">Холод идёт по замкнутому контуру. Отказ любого узла останавливает остальные, поэтому мы проходим весь круг: от компрессора до испарителя.</p>
+</section>
+
+<section class="story" id="circuit">
+  <div class="story__pin wrap">
+    <div class="story__panel" aria-live="off">
+      <p class="story__lab">Температура в камере</p>
+      <p class="bean__t"><span id="sT">−18,0</span>°C</p>
+      <p class="story__st"><i class="ctrl__dot" id="sDot"></i><span id="sS">Камера на режиме</span></p>
+    </div>
+    <div class="story__right">
+      <svg class="circuit" viewBox="0 0 460 340" role="img" aria-label="Контур холодильной машины: компрессор, конденсатор, регулирующий вентиль, испаритель">
+        <path id="cBase" d="M400 170V84Q400 60 376 60H84Q60 60 60 84V256Q60 280 84 280H376Q400 280 400 256Z" fill="none" stroke="#bccbd4" stroke-width="7" stroke-linejoin="round"/>
+        <path id="cFill" pathLength="1" d="M400 170V84Q400 60 376 60H84Q60 60 60 84V256Q60 280 84 280H376Q400 280 400 256Z" fill="none" stroke="#0a5c8f" stroke-width="7" stroke-linejoin="round" stroke-dasharray="1" stroke-dashoffset="0"/>
+        <g class="node" data-n="0"><circle cx="400" cy="170" r="30"/><path class="ic" d="M386 184 L400 154 L414 184 Z"/><text x="400" y="226" text-anchor="middle">Компрессор</text></g>
+        <g class="node" data-n="1"><rect x="176" y="42" width="108" height="36" rx="8"/><path class="ic" d="M190 60h12l6-10 10 20 10-20 10 20 10-20 6 10h12" fill="none"/><text x="230" y="30" text-anchor="middle">Конденсатор</text></g>
+        <g class="node" data-n="2"><path d="M40 146L80 194V146L40 194Z"/><text x="60" y="222" text-anchor="middle">Вентиль</text><text x="60" y="240" text-anchor="middle">и автоматика</text></g>
+        <g class="node" data-n="3"><rect x="176" y="262" width="108" height="36" rx="8"/><path class="ic" d="M190 280h12l6-10 10 20 10-20 10 20 10-20 6 10h12" fill="none"/><text x="230" y="324" text-anchor="middle">Испаритель</text></g>
+        <circle id="cDot" r="9" cx="400" cy="170" fill="#0a5c8f" stroke="#fff" stroke-width="3"/>
+      </svg>
+      <div class="story__text">
+        <div class="cap" data-i="0"><h3>Компрессор</h3><p>Агрегат не запускается или отключается по защите. Проверяем питание, ток, давление и масло. Ремонтируем или меняем компрессор и компрессорно-конденсаторный агрегат.</p></div>
+        <div class="cap" data-i="1"><h3>Конденсатор</h3><p>Грязные пластины и вставшие вентиляторы поднимают давление, и камера не набирает температуру. Чистим, ремонтируем или меняем.</p></div>
+        <div class="cap" data-i="2"><h3>Вентиль и автоматика</h3><p>Регулирующий вентиль и контроллер решают, сколько холода получит камера. Проверяем датчики, настраиваем параметры, обслуживаем автоматику.</p></div>
+        <div class="cap" data-i="3"><h3>Испаритель</h3><p>Обмерзание, сбой оттайки, утечка хладагента. Находим место утечки, устраняем её и заправляем систему.</p></div>
+        <div class="cap" data-i="4"><h3>Камера на режиме</h3><p>Температура вернулась на уставку. На все виды работ действует гарантия до 12 месяцев.</p></div>
+        <div class="story__bar" aria-hidden="true"><i id="sBar"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- БЕГУЩАЯ СТРОКА -->
+<div class="marq" aria-label="Бренды оборудования"><div class="marq__t" id="marq" aria-hidden="true"><span>Bitzer</span><span>Danfoss</span><span>Copeland</span><span>Carrier</span><span>Frascold</span><span>Alfa Laval</span><span>Bitzer</span><span>Danfoss</span><span>Copeland</span><span>Carrier</span><span>Frascold</span><span>Alfa Laval</span></div></div>
+
+<!-- СИМПТОМЫ -->
+<section class="sec wrap" id="symptom">
+  <h2 class="mask">Что у вас случилось?</h2>
+  <div data-pill role="tablist" aria-label="Что случилось" class="pills" id="pills">
+    <button data-pill-item data-k="0" role="tab" aria-controls="sym0">Не набирает температуру</button>
+    <button data-pill-item data-k="1" role="tab" aria-controls="sym1">Не работает агрегат</button>
+    <button data-pill-item data-k="2" role="tab" aria-controls="sym2">Плохо обслуживали</button>
+  </div>
+  <div class="sym">
+    <div class="sym__p" id="sym0" role="tabpanel">
+      <div><h3>Вероятные причины</h3>
+        <ul>
+          <li>Утечка хладагента и недозаправка контура</li>
+          <li>Загрязнённый конденсатор или остановившиеся вентиляторы</li>
+          <li>Обмерзший испаритель, сбой оттайки</li>
+          <li>Неисправный датчик или контроллер</li>
+        </ul></div>
+      <div><h3>Что делаем в первый визит</h3>
+        <ul>
+          <li>Замеряем давления и перегрев, проверяем температуры по контуру</li>
+          <li>Ищем утечку, если она есть</li>
+          <li>Называем причину и считаем смету, пока вы ещё на объекте</li>
+        </ul></div>
+    </div>
+    <div class="sym__p" id="sym1" role="tabpanel" hidden>
+      <div><h3>Вероятные причины</h3>
+        <ul>
+          <li>Компрессор не запускается или отключается по защите</li>
+          <li>Вышли из строя пускатель, реле или питание</li>
+          <li>Отказ контроллера или датчиков</li>
+          <li>Износ компрессорно-конденсаторного агрегата</li>
+        </ul></div>
+      <div><h3>Что делаем в первый визит</h3>
+        <ul>
+          <li>Проверяем питание, защиты, ток и состояние компрессора</li>
+          <li>Смотрим давление и масло в контуре</li>
+          <li>Предлагаем ремонт или замену агрегата, запчасти берём со своего склада</li>
+        </ul></div>
+    </div>
+    <div class="sym__p" id="sym2" role="tabpanel" hidden>
+      <div><h3>Что обычно найдём</h3>
+        <ul>
+          <li>Давно не чищенные конденсаторы и испарители</li>
+          <li>Автоматика, которую никто не проверял</li>
+          <li>Мелкие утечки, которые копились месяцами</li>
+          <li>Ремонт «до следующей поломки» вместо профилактики</li>
+        </ul></div>
+      <div><h3>Что делаем в первый визит</h3>
+        <ul>
+          <li>Осматриваем установку целиком и фиксируем её состояние</li>
+          <li>Называем риски и то, что нужно сделать в первую очередь</li>
+          <li>Предлагаем график планового обслуживания по договору</li>
+        </ul></div>
+    </div>
+    <a class="btn" href="#contact" id="symGo" data-magnetic><span>Вызвать инженера с этой проблемой</span></a>
+  </div>
+</section>
+
+<!-- УСЛУГИ -->
+<section class="sec wrap" id="services">
+  <h2 class="mask">Что мы делаем</h2>
+  <p class="sec__lead">Работаем с установками любой сложности: среднетемпературными камерами пищевых производств, промышленными чиллерами, скороморозильными аппаратами и холодильными складами.</p>
+  <ul class="svc" data-stagger>
+    <li><h3 data-roll>Аварийный и плановый ремонт</h3><p>Компрессоры, конденсаторы, испарители и чиллеры.</p></li>
+    <li><h3 data-roll>Утечки хладагента</h3><p>Диагностика, устранение утечек и заправка систем.</p></li>
+    <li><h3 data-roll>Автоматика и контроллеры</h3><p>Обслуживание, настройка и замена систем автоматики.</p></li>
+    <li><h3 data-roll>Агрегаты под ключ</h3><p>Ремонт и замена компрессорно-конденсаторных агрегатов.</p></li>
+    <li><h3 data-roll>Пусконаладка и модернизация</h3><p>Запуск нового и обновление устаревшего оборудования.</p></li>
+    <li><h3 data-roll>Договор на обслуживание</h3><p>Плановое обслуживание по графику, чтобы аварии случались реже.</p></li>
+  </ul>
+</section>
+
+<!-- СТОИМОСТЬ -->
+<section class="field" id="price">
+  <div class="wrap price">
+    <h2 class="mask">Сколько стоит приезд</h2>
+    <p class="price__n"><span data-count="2000">2 000</span> ₽</p>
+    <p class="price__t">Выезд инженера и диагностика на объекте. После диагностики вы получаете причину поломки и смету на ремонт. Остальные работы считаем по результатам осмотра, и вы знаете сумму до начала ремонта.</p>
+  </div>
+</section>
+
+<!-- ПРЕИМУЩЕСТВА -->
+<section class="sec wrap" id="why">
+  <h2 class="mask">Почему нам звонят снова</h2>
+  <div class="adv" data-stagger>
+    <div class="adv__i adv__i--a"><p class="adv__n"><span data-count="24">24</span> часа</p><p>от заявки до инженера на вашем объекте</p></div>
+    <div class="adv__i"><p class="adv__n">Свой склад</p><p>Запчасти и расходные материалы хранятся у нас, а не у поставщика</p></div>
+    <div class="adv__i"><p class="adv__n">До <span data-count="12">12</span> месяцев</p><p>гарантия на все виды выполненных работ</p></div>
+    <div class="adv__i adv__i--a"><p class="adv__n">Допуски</p><p>Опытные инженеры с допусками и сертификатами</p></div>
+  </div>
+</section>
+
+<!-- ПРОЦЕСС -->
+<section class="sec wrap" id="way">
+  <h2 class="mask">Как проходит работа</h2>
+  <div class="proc">
+    <div class="proc__track" aria-hidden="true"><i id="procBar"></i></div>
+    <ol class="proc__list">
+      <li><h3>Заявка</h3><p>Оставляете заявку на сайте. Расскажите, что случилось с камерой или агрегатом.</p></li>
+      <li><h3>Выезд в течение 24 часов</h3><p>Инженер приезжает на объект по Москве и Московской области.</p></li>
+      <li><h3>Диагностика на месте</h3><p>Находим причину и называем смету. Выезд с диагностикой стоит 2 000 ₽.</p></li>
+      <li><h3>Ремонт</h3><p>Согласовываем смету и чиним, запчасти берём со своего склада.</p></li>
+      <li><h3>Гарантия и обслуживание</h3><p>Даём гарантию до 12 месяцев и предлагаем договор на плановое обслуживание.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ДЛЯ КОГО -->
+<section class="field field--soft" id="who">
+  <div class="wrap who">
+    <h2 class="mask">С кем мы работаем</h2>
+    <p class="who__lead">Сейчас с нами работают 30 компаний. Только бизнес: договор, документы, гарантия.</p>
+    <ul class="who__ind" data-stagger>
+      <li>Пищевые производства</li>
+      <li>Логистика и холодильные склады</li>
+      <li>Фармацевтика</li>
+      <li>Ритейл</li>
+    </ul>
+    <div class="who__roles">
+      <div data-reveal><h3>Владельцу и директору</h3><p>Сроки названы заранее, смета согласуется до начала работ, гарантия до 12 месяцев на все виды работ.</p></div>
+      <div data-reveal><h3>Главному инженеру</h3><p>Разговариваем на языке контура: давления, перегрев, токи, настройка автоматики и подбор решения под вашу задачу.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec wrap" id="faq">
+  <h2 class="mask">Вопросы перед вызовом</h2>
+  <div class="faq">
+    <details class="faq__i"><summary>Сколько стоит выезд?</summary><div><p>Выезд инженера вместе с диагностикой стоит 2 000 ₽. Стоимость ремонта называем после диагностики.</p></div></details>
+    <details class="faq__i"><summary>Как быстро приедет инженер?</summary><div><p>В течение 24 часов с момента заявки.</p></div></details>
+    <details class="faq__i"><summary>В каких районах работаете?</summary><div><p>В Москве и Московской области.</p></div></details>
+    <details class="faq__i"><summary>С каким оборудованием работаете?</summary><div><p>Обслуживаем оборудование Bitzer, Danfoss, Copeland, Carrier, Frascold, Alfa Laval и подбираем решения под конкретную задачу производства: от камер до чиллеров, скороморозильных аппаратов и холодильных складов.</p></div></details>
+    <details class="faq__i"><summary>Какая гарантия на работы?</summary><div><p>До 12 месяцев на все виды выполненных работ.</p></div></details>
+    <details class="faq__i"><summary>Можно заключить договор на обслуживание?</summary><div><p>Да. Оставьте заявку и напишите, что нужен договор: согласуем график планового обслуживания.</p></div></details>
+  </div>
+</section>
+
+<!-- ЗАЯВКА -->
+<section class="field field--form" id="contact">
+  <div class="wrap contact">
+    <div class="contact__head">
+      <h2 class="mask">Вызвать инженера</h2>
+      <p>Оставьте заявку. Инженер приедет в течение 24 часов. Выезд с диагностикой стоит 2 000 ₽.</p>
+    </div>
+    <form class="form" id="leadForm" novalidate>
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+      <label class="field__l"><span>Как к вам обращаться</span><input type="text" name="name" autocomplete="name" required></label>
+      <label class="field__l"><span>Компания</span><input type="text" name="company" autocomplete="organization"></label>
+      <label class="field__l"><span>Телефон или Telegram</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7" required></label>
+      <label class="field__l"><span>Что случилось</span>
+        <select name="problem" id="probSelect">
+          <option>Камера не набирает температуру</option>
+          <option>Не работает холодильный агрегат</option>
+          <option>Нужно нормальное обслуживание</option>
+          <option>Пусконаладка или модернизация</option>
+          <option>Договор на обслуживание</option>
+          <option>Другое</option>
+        </select>
+      </label>
+      <label class="field__l field__l--wide"><span>Что нужно знать инженеру</span><textarea name="comment" rows="3" placeholder="Марка оборудования, адрес объекта, что уже пробовали"></textarea></label>
+      <label class="check"><input type="checkbox" name="consent" required><span>Согласие на обработку данных по <a href="privacy.html">политике конфиденциальности</a></span></label>
+      <button class="btn btn--wide" type="submit" data-magnetic><span>Отправить заявку</span></button>
+      <p class="form__note" id="formNote" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer__name" aria-hidden="true">ПромХолодКомплект</p>
+  <div class="wrap footer__meta">
+    <p>Ремонт, обслуживание и наладка промышленного холодильного оборудования. Москва и Московская область.</p>
+    <p><a href="privacy.html">Политика конфиденциальности</a></p>
+    <p>© <span id="year">2026</span> ПромХолодКомплект</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="motion.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
