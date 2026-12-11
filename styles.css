@@ -194,3 +194,10 @@ h2.mask{font-size:clamp(36px,5.8vw,78px);line-height:.98;letter-spacing:-.035em;
   .cap{position:static;margin-bottom:22px}.story__text{min-height:0}.story__bar{display:none}
   .is-alarm .ctrl__dot{animation:none}
 }
+
+/* узкий экран: все три кнопки симптомов видны, название в подвале не обрезается */
+@media (max-width:480px){
+  #pills{display:flex;width:100%;max-width:100%}
+  #pills [data-pill-item]{flex:1 1 0;min-width:0;padding-inline:6px;font-size:14px;line-height:1.3;white-space:normal}
+  .footer__name{font-size:8.4vw!important}
+}
